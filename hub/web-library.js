@@ -86,12 +86,16 @@ export function verifyAssets(entry,assets){
   const metadata=parse('character.json')
   assert(object(metadata)&&Object.keys(metadata).every(k=>['id','name','author','authors'].includes(k))&&['id','name'].every(k=>metadata[k]===entry[k])&&characterAuthors(metadata)&&JSON.stringify(characterAuthors(metadata))===JSON.stringify(characterAuthors(entry)),'Character metadata differs from its catalog entry.')
   const prefix=`/hotw/characters/${entry.id}/`,paths=new Set(entry.files.map(f=>f.path))
-  const materials=parse('materials.json'),materialFields=new Set(['Stages','alphaRef','alphaTest','castShadows','class','doubleSided','dynamicCubemap','mapTo','materialTag0','name','version'])
+  const materials=parse('materials.json'),materialFields=new Set(['Stages','alphaRef','alphaTest','castShadows','class','doubleSided','dynamicCubemap','mapTo','materialTag0','name','subSurface','subSurfaceIntensity','version'])
   const stageFields=new Set(['ambientOcclusionMap','baseColorFactor','baseColorMap','diffuseColor','diffuseMap','emissiveFactor','emissiveIntensityNits','emissiveMap','metallicFactor','metallicMap','normalMap','normalMapStrength','opacityFactor','opacityMap','roughnessFactor','roughnessMap','specular','specularPower'])
   const belongs=value=>typeof value==='string'&&value.startsWith(prefix)&&paths.has(value.slice(prefix.length))
   assert(object(materials)&&Object.keys(materials).length>0&&Object.keys(materials).length<=128,'Invalid materials.')
   for(const [name,mat]of Object.entries(materials)){
-    assert(new RegExp(`^hotw_character_${entry.id.replaceAll('-','_')}_[a-zA-Z0-9_]+$`).test(name)&&object(mat)&&Object.keys(mat).every(k=>materialFields.has(k))&&mat.class==='Material'&&mat.name===name&&mat.mapTo===name,'Materials must belong to this character.')
+    assert(new RegExp(`^hotw_character_${entry.id.replaceAll('-','_')}_[a-zA-Z0-9_]+$`).test(name)&&object(mat)&&mat.class==='Material'&&mat.name===name&&mat.mapTo===name,'Materials must belong to this character.')
+    assert(Object.keys(mat).every(k=>materialFields.has(k)),'Unsupported character material field.')
+    if(Object.hasOwn(mat,'subSurface')||Object.hasOwn(mat,'subSurfaceIntensity')){
+      assert(mat.version===1.5&&mat.subSurface===true&&mat.subSurfaceIntensity===3/255,'Invalid character motion blur material tag.')
+    }
     assert(Array.isArray(mat.Stages)&&mat.Stages.length>0&&mat.Stages.length<=4,'Invalid material stages.')
     for(const stage of mat.Stages){assert(object(stage)&&Object.keys(stage).every(k=>stageFields.has(k)),'Unsupported material stage.');for(const [k,v]of Object.entries(stage))if(k.endsWith('Map'))assert(belongs(v),'Materials may only reference this character’s textures.')}
   }

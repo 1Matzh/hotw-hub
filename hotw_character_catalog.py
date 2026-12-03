@@ -27,7 +27,7 @@ CHANGE_SIGNAL = 'characters-changed.json'
 MAX_ASSET = 80 * 1024 * 1024
 MAX_CHARACTER = 220 * 1024 * 1024
 MATERIAL_FIELDS = {'Stages', 'alphaRef', 'alphaTest', 'castShadows', 'class', 'doubleSided',
-                   'dynamicCubemap', 'mapTo', 'materialTag0', 'name', 'version'}
+                   'dynamicCubemap', 'mapTo', 'materialTag0', 'name', 'subSurface', 'subSurfaceIntensity', 'version'}
 STAGE_FIELDS = {'ambientOcclusionMap', 'baseColorFactor', 'baseColorMap', 'diffuseColor',
                 'diffuseMap', 'emissiveFactor', 'emissiveIntensityNits', 'emissiveMap',
                 'metallicFactor', 'metallicMap', 'normalMap', 'normalMapStrength',
@@ -149,9 +149,13 @@ def verify_assets(directory, entry):
     require(isinstance(materials, dict) and 0 < len(materials) <= 128, 'Invalid materials.')
     for name, material in materials.items():
         require(re.fullmatch(r'hotw_character_' + re.escape(character.replace('-', '_')) + r'_[a-zA-Z0-9_]+', name)
-                and isinstance(material, dict) and material.keys() <= MATERIAL_FIELDS
+                and isinstance(material, dict)
                 and material.get('class') == 'Material' and material.get('name') == name
                 and material.get('mapTo') == name, 'Materials must belong to this character.')
+        require(material.keys() <= MATERIAL_FIELDS, 'Unsupported character material field.')
+        if 'subSurface' in material or 'subSurfaceIntensity' in material:
+            require(material.get('version') == 1.5 and material.get('subSurface') is True
+                    and material.get('subSurfaceIntensity') == 3 / 255, 'Invalid character motion blur material tag.')
         stages = material.get('Stages')
         require(isinstance(stages, list) and 0 < len(stages) <= 4, 'Invalid material stages.')
         for stage in stages:
