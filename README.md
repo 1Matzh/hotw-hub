@@ -35,25 +35,27 @@ Material names and `mapTo` values must start with `hotw_character_<id>_`, replac
 
 ## Roughness and motion blur
 
-For ordinary opaque PBR v1.5 surfaces, use `roughnessFactor: 0.9921568627450981` (`253 / 255`) in the visible stage of `materials.json`. HOTW uses that exact value to recognize the surface in BeamNG's material buffer. Set a constant roughness and remove any roughness map or roughness detail layer on that stage. Set the numeric value in the JSON if the material editor rounds its display.
+To keep your own roughness on opaque PBR v1.5 surfaces, set `subSurface: true` and `subSurfaceIntensity: 0.011764705882352941` (`3 / 255`) on the material in `materials.json`, alongside `version` and `Stages`. Recent HOTW builds recognize this value in a separate channel of BeamNG's material buffer. Keep your authored roughness, roughness map, metallic factor, and normal maps. Enter the exact intensity in the JSON if the material editor rounds its display.
 
 ```json
 {
   "version": 1.5,
+  "subSurface": true,
+  "subSurfaceIntensity": 0.011764705882352941,
   "Stages": [
     {
       "baseColorMap": "/hotw/characters/example-driver/textures/suit.color.dds",
       "normalMap": "/hotw/characters/example-driver/textures/suit.normal.dds",
       "metallicFactor": 0,
-      "roughnessFactor": 0.9921568627450981
+      "roughnessFactor": 0.4
     }
   ]
 }
 ```
 
-Keep the character's base color, normal, opacity, and other surface maps as appropriate. Opaque alpha cutouts can use the same value while retaining alpha testing. A translucent visor can keep its own roughness, with the opaque helmet and suit tagged separately. If a surface must stay polished or chrome, retain its authored roughness and note the material name in your pull request for review.
+Opaque alpha cutouts can retain alpha testing. Check translucent materials in-game because their prepass coverage depends on BeamNG's material settings. The marker uses a small lighting coefficient, so a material that already relies on custom subsurface scattering should be noted in the pull request.
 
-For classic v1 stages, set `specularPower: 8.004435665644374` and keep `diffuseMap` and `specular`. BeamNG converts that power to the same reserved roughness.
+Older HOTW builds can still recognize opaque matte PBR stages with a constant `roughnessFactor: 0.9921568627450981` (`253 / 255`) and no roughness map. For the same fallback on a classic v1 stage, use `specularPower: 8.004435665644374` and keep `diffuseMap` and `specular`. Keep existing skin and eye settings when they already give the intended result.
 
 Check the character from the cockpit with motion blur enabled, especially during a turn. Include an in-game screenshot with your submission and note the graphics settings used for testing.
 
