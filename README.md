@@ -33,6 +33,28 @@ Use one item in `authors` for each creator (up to 10 names). The game and Hub jo
 
 Material names and `mapTo` values must start with `hotw_character_<id>_`, replacing hyphens in the ID with underscores for the material name. Texture paths in the material and recolor files should point to `/hotw/characters/<id>/` and stay within that character's folder. Keep the model's Collada references local to the asset. The catalog accepts model, texture, and metadata files.
 
+## Roughness and motion blur
+
+For ordinary opaque surfaces, use `roughnessFactor: 0.9921568627450981` (`253 / 255`) in the visible stage of `materials.json`. HOTW uses that exact value to recognize the surface in BeamNG's material buffer. Set a constant roughness and remove any roughness map or roughness detail layer on that stage. Set the numeric value in the JSON if the material editor rounds its display.
+
+```json
+{
+  "version": 1.5,
+  "Stages": [
+    {
+      "baseColorMap": "/hotw/characters/example-driver/textures/suit.color.dds",
+      "normalMap": "/hotw/characters/example-driver/textures/suit.normal.dds",
+      "metallicFactor": 0,
+      "roughnessFactor": 0.9921568627450981
+    }
+  ]
+}
+```
+
+Keep the character's base color, normal, opacity, and other surface maps as appropriate. Opaque alpha cutouts can use the same value while retaining alpha testing. A translucent visor can keep its own roughness, with the opaque helmet and suit tagged separately. If a surface must stay polished or chrome, retain its authored roughness and note the material name in your pull request for review.
+
+Check the character from the cockpit with motion blur enabled, especially during a turn. Include an in-game screenshot with your submission and note the graphics settings used for testing.
+
 ## How the catalog verifies downloads
 
 Run the generator again whenever any asset changes. It reads each file as bytes and records its relative `path`, its exact byte count as `size`, and its SHA-256 checksum as `sha256`. The HOTW Hub checks the size and checksum before installing a character. The generator uses Python's standard library.
