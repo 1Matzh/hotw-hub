@@ -13,17 +13,19 @@
       {
         "baseColorMap": "/hotw/characters/robocop/pbr/glove-albedo.color.dds",
         "baseColorFactor": [
-          3,
-          3,
-          3,
+          1,
+          1,
+          1,
           1
         ],
-        "metallicFactor": 0.8,
-        "roughnessFactor": 0.5,
+        "metallicFactor": 1.0,
+        "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/1.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_1": {
     "class": "Material",
@@ -39,17 +41,19 @@
       {
         "baseColorMap": "/hotw/characters/robocop/pbr/glove-albedo.color.dds",
         "baseColorFactor": [
-          3,
-          3,
-          3,
+          1,
+          1,
+          1,
           1
         ],
-        "metallicFactor": 0.8,
-        "roughnessFactor": 0.5,
+        "metallicFactor": 1.0,
+        "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/1.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_2": {
     "class": "Material",
@@ -74,7 +78,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/3.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_3": {
     "class": "Material",
@@ -99,7 +105,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/5.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_4": {
     "class": "Material",
@@ -124,7 +132,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/7.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_5": {
     "class": "Material",
@@ -149,7 +159,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/5.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_6": {
     "class": "Material",
@@ -174,7 +186,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/9.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_7": {
     "class": "Material",
@@ -199,7 +213,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/11.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_8": {
     "class": "Material",
@@ -224,7 +240,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/5.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_9": {
     "class": "Material",
@@ -249,7 +267,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/5.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_10": {
     "class": "Material",
@@ -274,7 +294,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/5.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_11": {
     "class": "Material",
@@ -299,7 +321,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/11.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_12": {
     "class": "Material",
@@ -324,7 +348,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/5.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_13": {
     "class": "Material",
@@ -349,7 +375,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/3.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_14": {
     "class": "Material",
@@ -377,7 +405,7 @@
           0.03,
           1
         ],
-        "specularPower": 16,
+        "specularPower": 8.004435665644374,
         "normalMap": "/hotw/characters/robocop/textures/13.normal.dds",
         "normalMapStrength": 0.15
       }
@@ -406,7 +434,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/5.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_16": {
     "class": "Material",
@@ -431,7 +461,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/15.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_17": {
     "class": "Material",
@@ -456,7 +488,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/17.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_18": {
     "class": "Material",
@@ -481,7 +515,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/19.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_19": {
     "class": "Material",
@@ -506,7 +542,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/17.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_20": {
     "class": "Material",
@@ -528,7 +566,7 @@
           1
         ],
         "metallicFactor": 0.0,
-        "roughnessFactor": 0.16,
+        "roughnessFactor": 0.9921568627450981,
         "normalMap": "/hotw/characters/robocop/textures/21.normal.dds",
         "normalMapStrength": 0.35
       }
@@ -557,7 +595,9 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/17.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_robocop_22": {
     "class": "Material",
@@ -582,6 +622,8 @@
         "roughnessFactor": 0.28,
         "normalMap": "/hotw/characters/robocop/textures/23.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   }
 }

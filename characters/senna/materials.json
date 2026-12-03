@@ -23,7 +23,9 @@
         "normalMap": "/hotw/characters/senna/textures/1.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_senna_1": {
     "class": "Material",
@@ -49,7 +51,9 @@
         "normalMap": "/hotw/characters/senna/textures/3.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_senna_2": {
     "class": "Material",
@@ -75,7 +79,9 @@
         "normalMap": "/hotw/characters/senna/textures/3.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_senna_3": {
     "class": "Material",
@@ -101,7 +107,9 @@
         "normalMap": "/hotw/characters/senna/textures/1.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_senna_4": {
     "class": "Material",
@@ -127,7 +135,9 @@
         "normalMap": "/hotw/characters/senna/textures/7.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_senna_5": {
     "class": "Material",
@@ -153,7 +163,9 @@
         "normalMap": "/hotw/characters/senna/textures/1.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_senna_6": {
     "class": "Material",
@@ -179,7 +191,9 @@
         "normalMap": "/hotw/characters/senna/textures/7.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_senna_7": {
     "class": "Material",
@@ -207,7 +221,7 @@
           0.03,
           1
         ],
-        "specularPower": 16,
+        "specularPower": 8.004435665644374,
         "normalMap": "/hotw/characters/senna/textures/11.normal.dds",
         "normalMapStrength": 0.15
       }
@@ -239,7 +253,7 @@
           0.03,
           1
         ],
-        "specularPower": 16,
+        "specularPower": 8.004435665644374,
         "normalMap": "/hotw/characters/senna/textures/13.normal.dds",
         "normalMapStrength": 0.15
       }

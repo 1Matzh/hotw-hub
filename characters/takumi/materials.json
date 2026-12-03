@@ -21,7 +21,7 @@
           0.03,
           1
         ],
-        "specularPower": 16
+        "specularPower": 8.004435665644374
       }
     ],
     "dynamicCubemap": false,
@@ -52,7 +52,9 @@
     "dynamicCubemap": false,
     "castShadows": true,
     "materialTag0": "hotw",
-    "version": 1.5
+    "version": 1.5,
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_takumi_2": {
     "class": "Material",
@@ -76,7 +78,7 @@
           0.03,
           1
         ],
-        "specularPower": 16
+        "specularPower": 8.004435665644374
       }
     ],
     "dynamicCubemap": false,
@@ -106,7 +108,7 @@
           0.03,
           1
         ],
-        "specularPower": 16
+        "specularPower": 8.004435665644374
       }
     ],
     "dynamicCubemap": false,
@@ -139,7 +141,9 @@
     "dynamicCubemap": false,
     "castShadows": true,
     "materialTag0": "hotw",
-    "version": 1.5
+    "version": 1.5,
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_takumi_5": {
     "class": "Material",
@@ -166,6 +170,8 @@
     "dynamicCubemap": false,
     "castShadows": true,
     "materialTag0": "hotw",
-    "version": 1.5
+    "version": 1.5,
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   }
 }

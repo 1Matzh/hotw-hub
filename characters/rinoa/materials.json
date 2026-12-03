@@ -25,7 +25,7 @@
           0.03,
           1
         ],
-        "specularPower": 16,
+        "specularPower": 8.004435665644374,
         "normalMap": "/hotw/characters/rinoa/textures/1.normal.dds",
         "normalMapStrength": 0.15
       }
@@ -55,7 +55,9 @@
         "normalMap": "/hotw/characters/rinoa/textures/3.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_rinoa_2": {
     "class": "Material",
@@ -81,7 +83,9 @@
         "normalMap": "/hotw/characters/rinoa/textures/3.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_rinoa_3": {
     "class": "Material",
@@ -109,7 +113,7 @@
           0.03,
           1
         ],
-        "specularPower": 16,
+        "specularPower": 8.004435665644374,
         "normalMap": "/hotw/characters/rinoa/textures/5.normal.dds",
         "normalMapStrength": 0.15
       }
@@ -141,7 +145,9 @@
         "normalMap": "/hotw/characters/rinoa/textures/7.normal.dds",
         "normalMapStrength": 0.12
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_rinoa_5": {
     "class": "Material",
@@ -163,7 +169,7 @@
           1
         ],
         "metallicFactor": 0.0,
-        "roughnessFactor": 0.16,
+        "roughnessFactor": 0.9921568627450981,
         "normalMap": "/hotw/characters/rinoa/textures/9.normal.dds"
       }
     ]
@@ -192,7 +198,9 @@
         "normalMap": "/hotw/characters/rinoa/textures/11.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_rinoa_7": {
     "class": "Material",
@@ -218,7 +226,9 @@
         "normalMap": "/hotw/characters/rinoa/textures/5.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_rinoa_8": {
     "class": "Material",
@@ -246,7 +256,9 @@
         "normalMap": "/hotw/characters/rinoa/textures/7.normal.dds",
         "normalMapStrength": 0.12
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_rinoa_9": {
     "class": "Material",
@@ -274,7 +286,9 @@
         "normalMap": "/hotw/characters/rinoa/textures/7.normal.dds",
         "normalMapStrength": 0.12
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_rinoa_10": {
     "class": "Material",
@@ -302,7 +316,9 @@
         "normalMap": "/hotw/characters/rinoa/textures/7.normal.dds",
         "normalMapStrength": 0.12
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_rinoa_11": {
     "class": "Material",
@@ -330,7 +346,9 @@
         "normalMap": "/hotw/characters/rinoa/textures/7.normal.dds",
         "normalMapStrength": 0.12
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_rinoa_12": {
     "class": "Material",
@@ -358,7 +376,9 @@
         "normalMap": "/hotw/characters/rinoa/textures/7.normal.dds",
         "normalMapStrength": 0.12
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_rinoa_13": {
     "class": "Material",
@@ -384,7 +404,9 @@
         "normalMap": "/hotw/characters/rinoa/textures/3.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_rinoa_14": {
     "class": "Material",
@@ -410,7 +432,9 @@
         "normalMap": "/hotw/characters/rinoa/textures/13.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_rinoa_15": {
     "class": "Material",
@@ -436,7 +460,9 @@
         "normalMap": "/hotw/characters/rinoa/textures/3.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_rinoa_16": {
     "class": "Material",
@@ -462,7 +488,9 @@
         "normalMap": "/hotw/characters/rinoa/textures/3.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_rinoa_17": {
     "class": "Material",
@@ -488,7 +516,9 @@
         "normalMap": "/hotw/characters/rinoa/textures/3.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_rinoa_18": {
     "class": "Material",
@@ -516,7 +546,7 @@
           0.03,
           1
         ],
-        "specularPower": 16,
+        "specularPower": 8.004435665644374,
         "normalMap": "/hotw/characters/rinoa/textures/1.normal.dds",
         "normalMapStrength": 0.15
       }
@@ -546,7 +576,9 @@
         "normalMap": "/hotw/characters/rinoa/textures/3.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_rinoa_20": {
     "class": "Material",
@@ -572,6 +604,8 @@
         "normalMap": "/hotw/characters/rinoa/textures/15.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   }
 }

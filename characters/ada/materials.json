@@ -22,10 +22,12 @@
         "roughnessFactor": 1.0,
         "normalMap": "/hotw/characters/ada/textures/1.normal.dds",
         "ambientOcclusionMap": "/hotw/characters/ada/pbr/0-ao.data.dds",
-        "roughnessMap": "/hotw/characters/ada/pbr/0-roughness.data.dds",
-        "metallicMap": "/hotw/characters/ada/pbr/0-metallic.data.dds"
+        "metallicMap": "/hotw/characters/ada/pbr/0-metallic.data.dds",
+        "roughnessMap": "/hotw/characters/ada/pbr/0-roughness.data.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_ada_1": {
     "class": "Material",
@@ -50,10 +52,12 @@
         "roughnessFactor": 1.0,
         "normalMap": "/hotw/characters/ada/textures/3.normal.dds",
         "ambientOcclusionMap": "/hotw/characters/ada/pbr/1-ao.data.dds",
-        "roughnessMap": "/hotw/characters/ada/pbr/1-roughness.data.dds",
-        "metallicMap": "/hotw/characters/ada/pbr/1-metallic.data.dds"
+        "metallicMap": "/hotw/characters/ada/pbr/1-metallic.data.dds",
+        "roughnessMap": "/hotw/characters/ada/pbr/1-roughness.data.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_ada_2": {
     "class": "Material",
@@ -78,7 +82,9 @@
         "roughnessFactor": 0.3,
         "normalMap": "/hotw/characters/ada/textures/5.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_ada_3": {
     "class": "Material",
@@ -103,10 +109,12 @@
         "roughnessFactor": 1.0,
         "normalMap": "/hotw/characters/ada/textures/7.normal.dds",
         "ambientOcclusionMap": "/hotw/characters/ada/pbr/3-ao.data.dds",
-        "roughnessMap": "/hotw/characters/ada/pbr/3-roughness.data.dds",
-        "metallicMap": "/hotw/characters/ada/pbr/3-metallic.data.dds"
+        "metallicMap": "/hotw/characters/ada/pbr/3-metallic.data.dds",
+        "roughnessMap": "/hotw/characters/ada/pbr/3-roughness.data.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_ada_4": {
     "class": "Material",
@@ -134,7 +142,7 @@
           0.03,
           1
         ],
-        "specularPower": 16,
+        "specularPower": 8.004435665644374,
         "normalMap": "/hotw/characters/ada/textures/9.normal.dds",
         "normalMapStrength": 0.15
       }
@@ -164,7 +172,9 @@
         "opacityFactor": 0,
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_ada_6": {
     "class": "Material",
@@ -192,7 +202,9 @@
         "normalMap": "/hotw/characters/ada/textures/12.normal.dds",
         "normalMapStrength": 0.15
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_ada_7": {
     "class": "Material",
@@ -214,10 +226,9 @@
           1
         ],
         "metallicFactor": 1.0,
-        "roughnessFactor": 1.0,
+        "roughnessFactor": 0.9921568627450981,
         "normalMap": "/hotw/characters/ada/textures/9.normal.dds",
         "ambientOcclusionMap": "/hotw/characters/ada/pbr/7-ao.data.dds",
-        "roughnessMap": "/hotw/characters/ada/pbr/7-roughness.data.dds",
         "metallicMap": "/hotw/characters/ada/pbr/7-metallic.data.dds"
       }
     ]
@@ -248,7 +259,9 @@
         "normalMap": "/hotw/characters/ada/textures/14.normal.dds",
         "normalMapStrength": 0.12
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_ada_9": {
     "class": "Material",
@@ -276,7 +289,7 @@
           0.03,
           1
         ],
-        "specularPower": 16,
+        "specularPower": 8.004435665644374,
         "normalMap": "/hotw/characters/ada/textures/16.normal.dds",
         "normalMapStrength": 0.15
       }
@@ -305,6 +318,8 @@
         "roughnessFactor": 0.3,
         "normalMap": "/hotw/characters/ada/textures/18.normal.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   }
 }

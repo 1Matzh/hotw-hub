@@ -24,7 +24,9 @@
         "ambientOcclusionMap": "/hotw/characters/dummy_robot/pbr/0-ao.data.dds",
         "metallicMap": "/hotw/characters/dummy_robot/pbr/robot-metallic.data.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_dummy_robot_1": {
     "class": "Material",
@@ -51,6 +53,8 @@
         "ambientOcclusionMap": "/hotw/characters/dummy_robot/pbr/1-ao.data.dds",
         "metallicMap": "/hotw/characters/dummy_robot/pbr/robot-metallic.data.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   }
 }

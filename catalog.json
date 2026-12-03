@@ -33,8 +33,8 @@
         },
         {
           "path": "materials.json",
-          "size": 8044,
-          "sha256": "95a2abd458827de59e938b6690e48b453fa5f1bf76ce4836752e6efa32a85224"
+          "size": 8600,
+          "sha256": "561b6a993445834bd092d4c32a7e98fc3072065a4561bfc8ef2d3be60fe38b26"
         },
         {
           "path": "pbr/0-ao.data.dds",
@@ -90,11 +90,6 @@
           "path": "pbr/7-metallic.data.dds",
           "size": 2796364,
           "sha256": "832457ed355cf1ec479f00084b737bc703449d3429386b1263f1548001c18d4c"
-        },
-        {
-          "path": "pbr/7-roughness.data.dds",
-          "size": 2796364,
-          "sha256": "913e9340110095bb2f0b54dca7da7eae547bb517e54ba0595568a9eff8b66ab8"
         },
         {
           "path": "pbr/hotw_character_ada_6-opacity.data.dds",
@@ -253,7 +248,7 @@
         }
       ],
       "createdAt": "2026-11-25T19:54:56Z",
-      "updatedAt": "2026-11-25T21:33:13Z"
+      "updatedAt": "2026-12-03T16:37:44Z"
     },
     {
       "id": "brian",
@@ -287,8 +282,8 @@
         },
         {
           "path": "materials.json",
-          "size": 4167,
-          "sha256": "842f8ef63adb98a5d4ad1388b977d42052016b51608c5c5b9743ad11e7ed89bb"
+          "size": 4314,
+          "sha256": "225456266063c6dc167e04378727b1c8cf3e88ffe7d0d68b12d119ed2c91c5e8"
         },
         {
           "path": "textures/0.color.dds",
@@ -332,7 +327,7 @@
         }
       ],
       "createdAt": "2026-11-25T19:54:56Z",
-      "updatedAt": "2026-11-25T21:33:13Z"
+      "updatedAt": "2026-12-03T16:37:44Z"
     },
     {
       "id": "dummy_robot",
@@ -366,8 +361,8 @@
         },
         {
           "path": "materials.json",
-          "size": 1617,
-          "sha256": "d7c49ecdb7b4074680dd13d3efb6580e4783636c1fb1a7ece1222b1bb9ed2ddf"
+          "size": 1763,
+          "sha256": "6582d87aaf3eb9604997a2904572d56169fa36a666993188f74142b8f183ed37"
         },
         {
           "path": "pbr/0-ao.data.dds",
@@ -406,7 +401,7 @@
         }
       ],
       "createdAt": "2026-11-25T19:54:56Z",
-      "updatedAt": "2026-11-25T21:33:13Z"
+      "updatedAt": "2026-12-03T16:37:44Z"
     },
     {
       "id": "james_bond",
@@ -440,8 +435,8 @@
         },
         {
           "path": "materials.json",
-          "size": 2817,
-          "sha256": "df7633965e84ad1bad0b691ba1d600af6c7fd8dbc629d654c169d6c6842b18cc"
+          "size": 2934,
+          "sha256": "143b3304dc02284762565e0247fc7c62cdc944606fbbfde67490969164ca45df"
         },
         {
           "path": "textures/0.color.dds",
@@ -505,7 +500,7 @@
         }
       ],
       "createdAt": "2026-11-25T19:54:56Z",
-      "updatedAt": "2026-11-25T21:33:13Z"
+      "updatedAt": "2026-12-03T16:37:44Z"
     },
     {
       "id": "rinoa",
@@ -539,8 +534,8 @@
         },
         {
           "path": "materials.json",
-          "size": 14594,
-          "sha256": "e39369ffbea6565f6762b5171d194dde63da0e917a8fe4761acb7b56714752f7"
+          "size": 15894,
+          "sha256": "89b91d2b53bd5e5532d8a4703cdd5cae499b3348cc4a0991db7be10e85ebd129"
         },
         {
           "path": "pbr/hotw_character_rinoa_10-opacity.data.dds",
@@ -694,7 +689,7 @@
         }
       ],
       "createdAt": "2026-11-25T19:54:56Z",
-      "updatedAt": "2026-11-25T21:33:13Z"
+      "updatedAt": "2026-12-03T16:37:44Z"
     },
     {
       "id": "t-800",
@@ -728,8 +723,8 @@
         },
         {
           "path": "materials.json",
-          "size": 4296,
-          "sha256": "86d073150714792007bc041afad90e0a0902a6cc5bfb96e0ea12402655510e06"
+          "size": 4676,
+          "sha256": "208660f0e8c6420a9cc40f078fb27258cab93d8e05d533a80708d0a2bea2484b"
         },
         {
           "path": "pbr/0-albedo-ao.data.dds",
@@ -808,7 +803,7 @@
         }
       ],
       "createdAt": "2026-11-25T19:54:56Z",
-      "updatedAt": "2026-11-25T21:33:13Z"
+      "updatedAt": "2026-12-03T16:37:44Z"
     },
     {
       "id": "senna",
@@ -842,8 +837,8 @@
         },
         {
           "path": "materials.json",
-          "size": 6008,
-          "sha256": "76c864f0e45cde877ca77ad333aa20eefdda81d1a799c2e9f3e451675d6e8de4"
+          "size": 6549,
+          "sha256": "bb49a857d33b139f357ebb58ef8fb8a0bd0b4c0faf2a2728899bf1264ca2045e"
         },
         {
           "path": "textures/0.color.dds",
@@ -967,7 +962,7 @@
         }
       ],
       "createdAt": "2026-11-25T19:54:56Z",
-      "updatedAt": "2026-11-25T21:33:13Z"
+      "updatedAt": "2026-12-03T16:37:44Z"
     },
     {
       "id": "robocop",
@@ -1001,18 +996,18 @@
         },
         {
           "path": "materials.json",
-          "size": 14641,
-          "sha256": "2728de373f265e4a830a4e5a8c97896be423037221ac7fe80075824ab787aec1"
+          "size": 16205,
+          "sha256": "608cb71a431653479bac57dd8dd5b03a4fdaaedb72d97eeaa910e6f5b2ec7409"
         },
         {
           "path": "pbr/glove-albedo.color.dds",
           "size": 87556,
-          "sha256": "c7c50fe30fd796ccd44189ac52b51dbdfb5f37598b68baa77b9eb3b664595402"
+          "sha256": "0caf6f2008901293561f67c3a21b08b458771ceb5197de2e4c860a4529c50a12"
         },
         {
           "path": "pbr/glove-albedo.color.png",
-          "size": 10175,
-          "sha256": "0be1deadd97da7ab3c9a7f14a8ef69b0339a4fff64fd8df03e9746717fd96d3b"
+          "size": 7202,
+          "sha256": "30440cb47e60c732c5c265aa8dee3d6b3713daefdae59294ec43496782565ca0"
         },
         {
           "path": "textures/1.normal.dds",
@@ -1186,7 +1181,7 @@
         }
       ],
       "createdAt": "2026-11-25T19:54:56Z",
-      "updatedAt": "2026-11-25T21:33:13Z"
+      "updatedAt": "2026-12-03T16:37:44Z"
     },
     {
       "id": "takumi",
@@ -1223,8 +1218,8 @@
         },
         {
           "path": "materials.json",
-          "size": 3809,
-          "sha256": "329e5a479ec962ceb74e78220fa7722edc7c07ac870ad6bd40dd0e493934ed4f"
+          "size": 4073,
+          "sha256": "ee14cdccd3f86d853819097d029f6f33e6f3b10775bf610e4bae3419e4abf513"
         },
         {
           "path": "textures/0.color.dds",
@@ -1283,7 +1278,7 @@
         }
       ],
       "createdAt": "2026-11-25T19:54:56Z",
-      "updatedAt": "2026-11-25T21:33:13Z"
+      "updatedAt": "2026-12-03T16:37:44Z"
     }
   ]
 }

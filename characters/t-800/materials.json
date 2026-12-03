@@ -23,7 +23,9 @@
         "normalMap": "/hotw/characters/t-800/textures/1.normal.dds",
         "ambientOcclusionMap": "/hotw/characters/t-800/pbr/0-albedo-ao.data.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_t_800_1": {
     "class": "Material",
@@ -49,7 +51,9 @@
         "normalMap": "/hotw/characters/t-800/textures/1.normal.dds",
         "ambientOcclusionMap": "/hotw/characters/t-800/pbr/1-albedo-ao.data.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_t_800_2": {
     "class": "Material",
@@ -75,7 +79,9 @@
         "normalMap": "/hotw/characters/t-800/textures/3.normal.dds",
         "ambientOcclusionMap": "/hotw/characters/t-800/pbr/2-albedo-ao.data.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_t_800_3": {
     "class": "Material",
@@ -97,7 +103,7 @@
           1
         ],
         "metallicFactor": 0.0,
-        "roughnessFactor": 0.2,
+        "roughnessFactor": 0.9921568627450981,
         "normalMap": "/hotw/characters/t-800/textures/3.normal.dds",
         "emissiveMap": "/hotw/characters/t-800/pbr/eyes-emission.color.dds",
         "emissiveFactor": [
@@ -134,7 +140,9 @@
         "normalMap": "/hotw/characters/t-800/textures/5.normal.dds",
         "ambientOcclusionMap": "/hotw/characters/t-800/pbr/4-albedo-ao.data.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   },
   "hotw_character_t_800_5": {
     "class": "Material",
@@ -160,6 +168,8 @@
         "normalMap": "/hotw/characters/t-800/textures/1.normal.dds",
         "ambientOcclusionMap": "/hotw/characters/t-800/pbr/5-albedo-ao.data.dds"
       }
-    ]
+    ],
+    "subSurface": true,
+    "subSurfaceIntensity": 0.011764705882352941
   }
 }
