@@ -118,6 +118,9 @@ THE SOFTWARE.
           <button class="filter-button" id="sort-new" aria-pressed="true"><svg class="icon" aria-hidden="true" data-icon="sun"></svg> New</button>
           <button class="filter-button" id="sort-updated" aria-pressed="false"><svg class="icon" aria-hidden="true" data-icon="arrow-clockwise"></svg> Updated</button>
         </div>
+        <div class="catalog-filters" id="installed-actions" hidden>
+          <button id="open-characters-folder" class="filter-button" type="button"><svg class="icon" data-icon="folder2-open" aria-hidden="true"></svg> Open characters folder</button>
+        </div>
         <div id="catalog-loading" class="catalog-loading" role="status" aria-label="Loading catalog" hidden><span class="spinner" aria-hidden="true"></span></div>
         <div class="empty-state" id="empty-state" hidden>
           <div class="empty-preview" aria-hidden="true"><span></span><span></span><span></span></div>
@@ -139,6 +142,7 @@ THE SOFTWARE.
       <svg class="icon" aria-hidden="true" data-icon="download"></svg>
       <span id="transfer-message" role="status"></span>
     </div>
+    <code id="transfer-location" class="transfer-location muted" hidden></code>
     <progress id="download-progress" max="1" aria-label="Character download progress"></progress>
     <div class="transfer-meta muted"><span id="transfer-count"></span><span id="transfer-percent"></span></div>
   </section>

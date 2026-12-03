@@ -140,6 +140,8 @@ function render() {
   $('choose-setup').hidden = !hubApi.connection
   $('installed-tab').title = `${t('Installed')} (${state.installed.length})`
   $('view-label').textContent = t(view === 'catalog' ? 'Character catalog' : preferences ? 'Settings' : 'Installed')
+  $('installed-actions').hidden = view !== 'installed' || !state.connection?.canOpenCharacterFolder
+  $('open-characters-folder').disabled = busy
   $('catalog-tab').setAttribute('aria-pressed', view === 'catalog')
   $('installed-tab').setAttribute('aria-pressed', view === 'installed')
   $('choose').disabled = busy
@@ -376,6 +378,9 @@ function change(character, action) {
 function trackOperation(name, action) {
   const transfer = $('transfer'), bar = $('download-progress'), message = $('transfer-message')
   const count = $('transfer-count'), percent = $('transfer-percent')
+  const location = $('transfer-location')
+  location.textContent = action === 'remove' ? '' : state.connection?.downloadLocation || ''
+  location.hidden = !location.textContent
   transfer.hidden = false
   bar.removeAttribute('value')
   drawIcon(transfer.querySelector('svg'), action === 'remove' ? 'trash3-fill' : 'download')
@@ -509,6 +514,7 @@ async function reconnectGame() {
 }
 $('choose').onclick = reconnectGame
 $('choose-setup').onclick = reconnectGame
+$('open-characters-folder').onclick = () => run('', () => hubApi.open_character_folder())
 
 await run('', async () => {
   try { state = await hubApi.initialize() }

@@ -1,8 +1,8 @@
 // Hands on the Wheel (HOTW)
 // Copyright (c) 2026 1Matzh
 // SPDX-License-Identifier: MIT
-// The game owns the filesystem root. The website receives no OS path and has
-// no filesystem picker, arbitrary-directory access or engine-command endpoint.
+// The game owns the filesystem root. It provides a display path for the
+// character folder and handles opening that specific folder.
 export class GameConnectionError extends Error{
   constructor(){super('Connection lost');this.name='GameConnectionError'}
 }
@@ -22,7 +22,7 @@ export class GameConnection{
     return response
   }
   async json(...args){const response=await this.request(...args);try{return await response.json()}catch{throw new GameConnectionError()}}
-  async connect(){const info=await this.json('session');if(info.protocol!==1||!info.success)throw Error('Please update Hands on the Wheel.');this.capabilities=info.capabilities||{};return new GameDirectory(this,'','BeamNG.drive',true)}
+  async connect(){const info=await this.json('session');if(info.protocol!==1||!info.success)throw Error('Please update Hands on the Wheel.');this.capabilities=info.capabilities||{};this.downloadLocation=typeof info.downloadLocation==='string'?info.downloadLocation:'';return new GameDirectory(this,'','BeamNG.drive',true)}
   async inventory(){const value=(await this.json('inventory')).characters;return Array.isArray(value)?value:[]}
   forget(path){for(const key of this.directories)if(key===path||key.startsWith(path+'/'))this.directories.delete(key);for(const key of this.kinds.keys())if(key===path||key.startsWith(path+'/'))this.kinds.delete(key)}
 }

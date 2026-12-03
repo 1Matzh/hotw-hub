@@ -260,7 +260,7 @@ export class Hub{
   }
   async snapshot(){
     const installed=this.library?await this.library.installed():[]
-    return {profile:this.library?this.library.root.name:null,language:this.language,locale:this.locale(),connection:this.library?{port:Number(this.connection.base.split(':').at(-1)),session:this.connection.session.slice(0,8)+'…'+this.connection.session.slice(-8)}:null,
+    return {profile:this.library?this.library.root.name:null,language:this.language,locale:this.locale(),connection:this.library?{port:Number(this.connection.base.split(':').at(-1)),session:this.connection.session.slice(0,8)+'…'+this.connection.session.slice(-8),downloadLocation:this.connection.downloadLocation,canOpenCharacterFolder:this.connection.capabilities.openCharacterFolder===true}:null,
       installed,catalog:[...(this.library?.catalog.values()||[])].map(entry=>{const item=installed.find(i=>i.id===entry.id);return{...entry,installed:Boolean(item),local:Boolean(item?.local),updateAvailable:Boolean(item?.updateAvailable)}})}
   }
   async initialize(){
@@ -283,6 +283,10 @@ export class Hub{
   portrait(id,local){return this.library.portrait(id,local)}
   async change(id,action){await this.library.change(id,action);return this.snapshot()}
   async download_progress(){return this.library?.progress}
+  async open_character_folder(){
+    const result=await this.connection.json('open-characters-folder','','POST')
+    assert(result.success,result.message||'Could not open the characters folder.')
+  }
   async check_connection(){if(this.library)await this.connection.request('session')}
   async addon_update_status(){return this.connection.json('addon-update')}
   async update_addon(progress=()=>{}){
