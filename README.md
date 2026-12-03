@@ -35,7 +35,7 @@ Material names and `mapTo` values must start with `hotw_character_<id>_`, replac
 
 ## Roughness and motion blur
 
-For ordinary opaque surfaces, use `roughnessFactor: 0.9921568627450981` (`253 / 255`) in the visible stage of `materials.json`. HOTW uses that exact value to recognize the surface in BeamNG's material buffer. Set a constant roughness and remove any roughness map or roughness detail layer on that stage. Set the numeric value in the JSON if the material editor rounds its display.
+For ordinary opaque PBR v1.5 surfaces, use `roughnessFactor: 0.9921568627450981` (`253 / 255`) in the visible stage of `materials.json`. HOTW uses that exact value to recognize the surface in BeamNG's material buffer. Set a constant roughness and remove any roughness map or roughness detail layer on that stage. Set the numeric value in the JSON if the material editor rounds its display.
 
 ```json
 {
@@ -52,6 +52,8 @@ For ordinary opaque surfaces, use `roughnessFactor: 0.9921568627450981` (`253 / 
 ```
 
 Keep the character's base color, normal, opacity, and other surface maps as appropriate. Opaque alpha cutouts can use the same value while retaining alpha testing. A translucent visor can keep its own roughness, with the opaque helmet and suit tagged separately. If a surface must stay polished or chrome, retain its authored roughness and note the material name in your pull request for review.
+
+For classic v1 stages, set `specularPower: 8.004435665644374` and keep `diffuseMap` and `specular`. BeamNG converts that power to the same reserved roughness.
 
 Check the character from the cockpit with motion blur enabled, especially during a turn. Include an in-game screenshot with your submission and note the graphics settings used for testing.
 
