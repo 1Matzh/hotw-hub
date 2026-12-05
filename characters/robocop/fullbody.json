@@ -1,346 +1,223 @@
 {
-  "source": "Converted community character on the shared HOTW humanoid",
-  "author": "taikoro3",
+  "nativeReady": true,
+  "originalSkin": true,
+  "skeletonProfile": "hotw-motion-original-skin",
+  "boneCount": 57,
+  "sourceSha256": "6a4ec07fae563f16ef776d477c15dab244e3fe26cfc2cf47779565d68acef92b",
   "meshes": [
     {
-      "name": "rig_hotw_gloves_R_robocop_00",
-      "vertices": 446,
-      "triangles": 698,
-      "material": "hotw_character_robocop_0",
-      "part": "gloves_R"
-    },
-    {
-      "name": "rig_hotw_sleeves_R_robocop_10",
+      "name": "rig_hotw_sleeves_R_robocop_580",
+      "part": "sleeves_R",
       "vertices": 129,
-      "triangles": 230,
-      "material": "hotw_character_robocop_0",
-      "part": "sleeves_R"
+      "triangles": 230
     },
     {
-      "name": "rig_hotw_gloves_L_robocop_20",
+      "name": "rig_hotw_gloves_robocop_580",
+      "part": "gloves",
       "vertices": 446,
-      "triangles": 698,
-      "material": "hotw_character_robocop_1",
-      "part": "gloves_L"
+      "triangles": 698
     },
     {
-      "name": "rig_hotw_sleeves_L_robocop_30",
+      "name": "rig_hotw_sleeves_L_robocop_590",
+      "part": "sleeves_L",
       "vertices": 129,
-      "triangles": 230,
-      "material": "hotw_character_robocop_1",
-      "part": "sleeves_L"
+      "triangles": 230
     },
     {
-      "name": "rig_hotw_upperbody_robocop_40",
-      "vertices": 706,
-      "triangles": 718,
-      "material": "hotw_character_robocop_2",
-      "part": "upperbody"
+      "name": "rig_hotw_gloves_robocop_590",
+      "part": "gloves",
+      "vertices": 446,
+      "triangles": 698
     },
     {
-      "name": "rig_hotw_lowerbody_robocop_40",
+      "name": "rig_hotw_upperbody_robocop_610",
+      "part": "upperbody",
+      "vertices": 702,
+      "triangles": 698
+    },
+    {
+      "name": "rig_hotw_sleeves_L_robocop_610",
+      "part": "sleeves_L",
+      "vertices": 20,
+      "triangles": 10
+    },
+    {
+      "name": "rig_hotw_sleeves_R_robocop_610",
+      "part": "sleeves_R",
+      "vertices": 20,
+      "triangles": 10
+    },
+    {
+      "name": "rig_hotw_lowerbody_robocop_610",
+      "part": "lowerbody",
       "vertices": 40,
-      "triangles": 28,
-      "material": "hotw_character_robocop_2",
-      "part": "lowerbody"
+      "triangles": 28
     },
     {
-      "name": "rig_hotw_sleeves_R_robocop_50",
-      "vertices": 786,
-      "triangles": 854,
-      "material": "hotw_character_robocop_3",
-      "part": "sleeves_R"
-    },
-    {
-      "name": "rig_hotw_sleeves_L_robocop_60",
-      "vertices": 793,
-      "triangles": 854,
-      "material": "hotw_character_robocop_3",
-      "part": "sleeves_L"
-    },
-    {
-      "name": "rig_hotw_upperbody_robocop_70",
+      "name": "rig_hotw_upperbody_robocop_620",
+      "part": "upperbody",
       "vertices": 323,
-      "triangles": 244,
-      "material": "hotw_character_robocop_3",
-      "part": "upperbody"
+      "triangles": 244
     },
     {
-      "name": "rig_hotw_lowerbody_robocop_70",
+      "name": "rig_hotw_sleeves_L_robocop_620",
+      "part": "sleeves_L",
+      "vertices": 793,
+      "triangles": 854
+    },
+    {
+      "name": "rig_hotw_sleeves_R_robocop_620",
+      "part": "sleeves_R",
+      "vertices": 786,
+      "triangles": 854
+    },
+    {
+      "name": "rig_hotw_lowerbody_robocop_620",
+      "part": "lowerbody",
       "vertices": 84,
-      "triangles": 48,
-      "material": "hotw_character_robocop_3",
-      "part": "lowerbody"
+      "triangles": 48
     },
     {
-      "name": "rig_hotw_upperbody_robocop_80",
+      "name": "rig_hotw_upperbody_robocop_630",
+      "part": "upperbody",
       "vertices": 112,
-      "triangles": 122,
-      "material": "hotw_character_robocop_4",
-      "part": "upperbody"
+      "triangles": 122
     },
     {
-      "name": "rig_hotw_sleeves_L_robocop_90",
+      "name": "rig_hotw_sleeves_L_robocop_640",
+      "part": "sleeves_L",
       "vertices": 100,
-      "triangles": 64,
-      "material": "hotw_character_robocop_5",
-      "part": "sleeves_L"
+      "triangles": 64
     },
     {
-      "name": "rig_hotw_sleeves_R_robocop_100",
+      "name": "rig_hotw_sleeves_R_robocop_640",
+      "part": "sleeves_R",
       "vertices": 101,
-      "triangles": 65,
-      "material": "hotw_character_robocop_5",
-      "part": "sleeves_R"
+      "triangles": 65
     },
     {
-      "name": "rig_hotw_upperbody_robocop_110",
+      "name": "rig_hotw_upperbody_robocop_650",
+      "part": "upperbody",
       "vertices": 211,
-      "triangles": 336,
-      "material": "hotw_character_robocop_6",
-      "part": "upperbody"
+      "triangles": 336
     },
     {
-      "name": "rig_hotw_lowerbody_robocop_120",
+      "name": "rig_hotw_lowerbody_robocop_660",
+      "part": "lowerbody",
       "vertices": 354,
-      "triangles": 302,
-      "material": "hotw_character_robocop_7",
-      "part": "lowerbody"
+      "triangles": 302
     },
     {
-      "name": "rig_hotw_upperbody_robocop_130",
+      "name": "rig_hotw_upperbody_robocop_670",
+      "part": "upperbody",
       "vertices": 33,
-      "triangles": 30,
-      "material": "hotw_character_robocop_8",
-      "part": "upperbody"
+      "triangles": 30
     },
     {
-      "name": "rig_hotw_lowerbody_robocop_140",
+      "name": "rig_hotw_lowerbody_robocop_680",
+      "part": "lowerbody",
       "vertices": 24,
-      "triangles": 12,
-      "material": "hotw_character_robocop_9",
-      "part": "lowerbody"
+      "triangles": 12
     },
     {
-      "name": "rig_hotw_sleeves_L_robocop_150",
+      "name": "rig_hotw_sleeves_L_robocop_690",
+      "part": "sleeves_L",
       "vertices": 16,
-      "triangles": 10,
-      "material": "hotw_character_robocop_10",
-      "part": "sleeves_L"
+      "triangles": 10
     },
     {
-      "name": "rig_hotw_sleeves_R_robocop_160",
+      "name": "rig_hotw_sleeves_R_robocop_690",
+      "part": "sleeves_R",
       "vertices": 17,
-      "triangles": 11,
-      "material": "hotw_character_robocop_10",
-      "part": "sleeves_R"
+      "triangles": 11
     },
     {
-      "name": "rig_hotw_lowerbody_robocop_170",
+      "name": "rig_hotw_lowerbody_robocop_700",
+      "part": "lowerbody",
       "vertices": 78,
-      "triangles": 62,
-      "material": "hotw_character_robocop_11",
-      "part": "lowerbody"
+      "triangles": 62
     },
     {
-      "name": "rig_hotw_lowerbody_robocop_180",
+      "name": "rig_hotw_lowerbody_robocop_710",
+      "part": "lowerbody",
       "vertices": 8,
-      "triangles": 4,
-      "material": "hotw_character_robocop_12",
-      "part": "lowerbody"
+      "triangles": 4
     },
     {
-      "name": "rig_hotw_lowerbody_robocop_190",
+      "name": "rig_hotw_lowerbody_robocop_720",
+      "part": "lowerbody",
       "vertices": 24,
-      "triangles": 16,
-      "material": "hotw_character_robocop_13",
-      "part": "lowerbody"
+      "triangles": 16
     },
     {
-      "name": "rig_hotw_head_robocop_200",
+      "name": "rig_hotw_head_robocop_740",
+      "part": "head",
       "vertices": 607,
-      "triangles": 1151,
-      "material": "hotw_character_robocop_14",
-      "part": "head"
+      "triangles": 1151
     },
     {
-      "name": "rig_hotw_head_robocop_210",
+      "name": "rig_hotw_head_robocop_750",
+      "part": "head",
       "vertices": 504,
-      "triangles": 914,
-      "material": "hotw_character_robocop_15",
-      "part": "head"
+      "triangles": 914
     },
     {
-      "name": "rig_hotw_head_robocop_220",
+      "name": "rig_hotw_head_robocop_760",
+      "part": "head",
       "vertices": 1324,
-      "triangles": 1710,
-      "material": "hotw_character_robocop_16",
-      "part": "head"
+      "triangles": 1710
     },
     {
-      "name": "rig_hotw_head_robocop_230",
+      "name": "rig_hotw_head_robocop_770",
+      "part": "head",
       "vertices": 242,
-      "triangles": 414,
-      "material": "hotw_character_robocop_17",
-      "part": "head"
+      "triangles": 414
     },
     {
-      "name": "rig_hotw_head_robocop_240",
+      "name": "rig_hotw_head_robocop_780",
+      "part": "head",
       "vertices": 468,
-      "triangles": 816,
-      "material": "hotw_character_robocop_18",
-      "part": "head"
+      "triangles": 816
     },
     {
-      "name": "rig_hotw_head_robocop_250",
+      "name": "rig_hotw_head_robocop_790",
+      "part": "head",
       "vertices": 152,
-      "triangles": 220,
-      "material": "hotw_character_robocop_19",
-      "part": "head"
+      "triangles": 220
     },
     {
-      "name": "rig_hotw_head_robocop_260",
+      "name": "rig_hotw_head_robocop_800",
+      "part": "head",
       "vertices": 194,
-      "triangles": 360,
-      "material": "hotw_character_robocop_20",
-      "part": "head"
+      "triangles": 360
     },
     {
-      "name": "rig_hotw_head_robocop_270",
+      "name": "rig_hotw_head_robocop_810",
+      "part": "head",
       "vertices": 599,
-      "triangles": 1143,
-      "material": "hotw_character_robocop_21",
-      "part": "head"
+      "triangles": 1143
     },
     {
-      "name": "rig_hotw_neck_robocop_280",
+      "name": "rig_hotw_head_robocop_830",
+      "part": "head",
       "vertices": 1068,
-      "triangles": 1359,
-      "material": "hotw_character_robocop_22",
-      "part": "neck"
+      "triangles": 1359
     }
   ],
-  "armSeamTrianglesDropped": 0,
-  "newBones": 0,
-  "calfSkin": {
-    "footNodeRole": "calf_extension",
-    "vertices": 186
-  },
   "sourceTriangles": 13723,
-  "wristSkin": {
-    "vertices": 343
-  },
-  "bootSkin": {
-    "vertices": 136,
-    "rigid": true
-  },
-  "nativeReady": true,
-  "eyeBones": 2,
-  "schema": 4,
-  "skeletonProfile": "hotw-humanoid-v4",
-  "boneCount": 74,
-  "jointIds": [
-    "hotw_v4_0",
-    "hotw_v4_1",
-    "hotw_v4_2",
-    "hotw_v4_3",
-    "hotw_v4_4",
-    "hotw_v4_5",
-    "hotw_v4_6",
-    "hotw_v4_7",
-    "hotw_v4_8",
-    "hotw_v4_9",
-    "hotw_v4_10",
-    "hotw_v4_11",
-    "hotw_v4_12",
-    "hotw_v4_13",
-    "hotw_v4_14",
-    "hotw_v4_15",
-    "hotw_v4_16",
-    "hotw_v4_17",
-    "hotw_v4_18",
-    "hotw_v4_19",
-    "hotw_v4_20",
-    "hotw_v4_21",
-    "hotw_v4_22",
-    "hotw_v4_23",
-    "hotw_v4_24",
-    "hotw_v4_25",
-    "hotw_v4_26",
-    "hotw_v4_27",
-    "hotw_v4_28",
-    "hotw_v4_29",
-    "hotw_v4_30",
-    "hotw_v4_31",
-    "hotw_v4_32",
-    "hotw_v4_33",
-    "hotw_v4_34",
-    "hotw_v4_35",
-    "hotw_v4_36",
-    "hotw_v4_37",
-    "hotw_v4_38",
-    "hotw_v4_39",
-    "hotw_v4_40",
-    "hotw_v4_41",
-    "hotw_v4_42",
-    "hotw_v4_43",
-    "hotw_v4_44",
-    "hotw_v4_45",
-    "hotw_v4_46",
-    "hotw_v4_47",
-    "hotw_v4_48",
-    "hotw_v4_49",
-    "hotw_v4_50",
-    "hotw_v4_51",
-    "hotw_v4_52",
-    "hotw_v4_53",
-    "hotw_v4_54",
-    "hotw_v4_55",
-    "hotw_v4_56",
-    "hotw_v4_57",
-    "hotw_v4_58",
-    "hotw_v4_59",
-    "hotw_v4_60",
-    "hotw_v4_61",
-    "hotw_v4_62",
-    "hotw_v4_63",
-    "hotw_v4_64",
-    "hotw_v4_65",
-    "hotw_v4_66",
-    "hotw_v4_67",
-    "hotw_v4_68",
-    "hotw_v4_69",
-    "hotw_v4_70",
-    "hotw_v4_71",
-    "hotw_v4_72",
-    "hotw_v4_73"
-  ],
-  "rig": "/hotw/humanoid/rig.json",
-  "migration": {
-    "neutralSurfaceMaxErrorMetres": 7.585749316980997e-10,
-    "sourceTopologyPreserved": true,
-    "elbowContactFit": true,
-    "forearmRollSamples": 1,
-    "calfEndpoints": true
-  },
+  "sourceWeights": 10318,
   "cullingBounds": {
     "min": [
       -0.7061036134564042,
       -0.9928640553701505,
-      -1.3050752795244644
+      -1.3050752800728802
     ],
     "max": [
       0.7022648494047466,
       1.287965440750122,
       0.5613575220108032
     ],
-    "maxSize": 1.5,
-    "paddingMetres": 0.15,
     "helper": "bounds",
-    "rendered": false,
-    "sampledPoses": 25,
-    "surfaces": [
-      "shared seated motion samples"
-    ]
+    "rendered": false
   }
 }

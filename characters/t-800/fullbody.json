@@ -1,202 +1,97 @@
 {
-  "source": "Converted community character on the shared HOTW humanoid",
-  "author": "taikoro3",
+  "nativeReady": true,
+  "originalSkin": true,
+  "skeletonProfile": "hotw-motion-original-skin",
+  "boneCount": 57,
+  "sourceSha256": "fe7c1d2ad86b28030fb7b9d4530e8a0c0901a56bee2eb066da38454cd0e4b090",
   "meshes": [
     {
-      "name": "rig_hotw_head_t_800_00",
+      "name": "rig_hotw_head_t_800_580",
+      "part": "head",
       "vertices": 14806,
-      "triangles": 21050,
-      "material": "hotw_character_t_800_0",
-      "part": "head"
+      "triangles": 21050
     },
     {
-      "name": "rig_hotw_head_t_800_10",
+      "name": "rig_hotw_head_t_800_590",
+      "part": "head",
       "vertices": 1488,
-      "triangles": 2780,
-      "material": "hotw_character_t_800_1",
-      "part": "head"
+      "triangles": 2780
     },
     {
-      "name": "rig_hotw_head_t_800_20",
+      "name": "rig_hotw_head_t_800_600",
+      "part": "head",
       "vertices": 442,
-      "triangles": 576,
-      "material": "hotw_character_t_800_2",
-      "part": "head"
+      "triangles": 576
     },
     {
-      "name": "rig_hotw_head_t_800_30",
+      "name": "rig_hotw_head_t_800_610",
+      "part": "head",
       "vertices": 87,
-      "triangles": 128,
-      "material": "hotw_character_t_800_3",
-      "part": "head"
+      "triangles": 128
     },
     {
-      "name": "rig_hotw_upperbody_t_800_40",
-      "vertices": 16681,
-      "triangles": 22317,
-      "material": "hotw_character_t_800_4",
-      "part": "upperbody"
+      "name": "rig_hotw_upperbody_t_800_630",
+      "part": "upperbody",
+      "vertices": 16679,
+      "triangles": 22309
     },
     {
-      "name": "rig_hotw_lowerbody_t_800_40",
+      "name": "rig_hotw_sleeves_L_t_800_630",
+      "part": "sleeves_L",
+      "vertices": 3271,
+      "triangles": 4323
+    },
+    {
+      "name": "rig_hotw_lowerbody_t_800_630",
+      "part": "lowerbody",
       "vertices": 788,
-      "triangles": 966,
-      "material": "hotw_character_t_800_4",
-      "part": "lowerbody"
+      "triangles": 966
     },
     {
-      "name": "rig_hotw_sleeves_L_t_800_50",
-      "vertices": 3255,
-      "triangles": 4315,
-      "material": "hotw_character_t_800_4",
-      "part": "sleeves_L"
+      "name": "rig_hotw_upperbody_t_800_640",
+      "part": "upperbody",
+      "vertices": 12403,
+      "triangles": 17503
     },
     {
-      "name": "rig_hotw_upperbody_t_800_60",
-      "vertices": 12405,
-      "triangles": 17511,
-      "material": "hotw_character_t_800_5",
-      "part": "upperbody"
+      "name": "rig_hotw_sleeves_R_t_800_640",
+      "part": "sleeves_R",
+      "vertices": 3298,
+      "triangles": 4341
     },
     {
-      "name": "rig_hotw_lowerbody_t_800_60",
+      "name": "rig_hotw_lowerbody_t_800_640",
+      "part": "lowerbody",
       "vertices": 30199,
-      "triangles": 40914,
-      "material": "hotw_character_t_800_5",
-      "part": "lowerbody"
+      "triangles": 40914
     },
     {
-      "name": "rig_hotw_sleeves_R_t_800_70",
-      "vertices": 3282,
-      "triangles": 4333,
-      "material": "hotw_character_t_800_5",
-      "part": "sleeves_R"
+      "name": "rig_hotw_sleeves_R_t_800_660",
+      "part": "sleeves_R",
+      "vertices": 1032,
+      "triangles": 1471
     },
     {
-      "name": "rig_hotw_sleeves_R_t_800_80",
-      "vertices": 1042,
-      "triangles": 1502,
-      "material": "hotw_character_t_800_5",
-      "part": "sleeves_R"
+      "name": "rig_hotw_gloves_t_800_660",
+      "part": "gloves",
+      "vertices": 5352,
+      "triangles": 6400
     },
     {
-      "name": "rig_hotw_gloves_R_t_800_90",
-      "vertices": 5294,
-      "triangles": 6369,
-      "material": "hotw_character_t_800_5",
-      "part": "gloves_R"
+      "name": "rig_hotw_sleeves_L_t_800_670",
+      "part": "sleeves_L",
+      "vertices": 1064,
+      "triangles": 1490
     },
     {
-      "name": "rig_hotw_gloves_L_t_800_100",
-      "vertices": 5307,
-      "triangles": 6369,
-      "material": "hotw_character_t_800_4",
-      "part": "gloves_L"
-    },
-    {
-      "name": "rig_hotw_sleeves_L_t_800_110",
-      "vertices": 1074,
-      "triangles": 1520,
-      "material": "hotw_character_t_800_4",
-      "part": "sleeves_L"
+      "name": "rig_hotw_gloves_t_800_670",
+      "part": "gloves",
+      "vertices": 5362,
+      "triangles": 6399
     }
   ],
-  "armSeamTrianglesDropped": 0,
-  "newBones": 0,
-  "calfSkin": {
-    "footNodeRole": "calf_extension",
-    "vertices": 15829
-  },
   "sourceTriangles": 130650,
-  "nativeReady": true,
-  "eyeBones": 2,
-  "schema": 4,
-  "skeletonProfile": "hotw-humanoid-v4",
-  "boneCount": 74,
-  "jointIds": [
-    "hotw_v4_0",
-    "hotw_v4_1",
-    "hotw_v4_2",
-    "hotw_v4_3",
-    "hotw_v4_4",
-    "hotw_v4_5",
-    "hotw_v4_6",
-    "hotw_v4_7",
-    "hotw_v4_8",
-    "hotw_v4_9",
-    "hotw_v4_10",
-    "hotw_v4_11",
-    "hotw_v4_12",
-    "hotw_v4_13",
-    "hotw_v4_14",
-    "hotw_v4_15",
-    "hotw_v4_16",
-    "hotw_v4_17",
-    "hotw_v4_18",
-    "hotw_v4_19",
-    "hotw_v4_20",
-    "hotw_v4_21",
-    "hotw_v4_22",
-    "hotw_v4_23",
-    "hotw_v4_24",
-    "hotw_v4_25",
-    "hotw_v4_26",
-    "hotw_v4_27",
-    "hotw_v4_28",
-    "hotw_v4_29",
-    "hotw_v4_30",
-    "hotw_v4_31",
-    "hotw_v4_32",
-    "hotw_v4_33",
-    "hotw_v4_34",
-    "hotw_v4_35",
-    "hotw_v4_36",
-    "hotw_v4_37",
-    "hotw_v4_38",
-    "hotw_v4_39",
-    "hotw_v4_40",
-    "hotw_v4_41",
-    "hotw_v4_42",
-    "hotw_v4_43",
-    "hotw_v4_44",
-    "hotw_v4_45",
-    "hotw_v4_46",
-    "hotw_v4_47",
-    "hotw_v4_48",
-    "hotw_v4_49",
-    "hotw_v4_50",
-    "hotw_v4_51",
-    "hotw_v4_52",
-    "hotw_v4_53",
-    "hotw_v4_54",
-    "hotw_v4_55",
-    "hotw_v4_56",
-    "hotw_v4_57",
-    "hotw_v4_58",
-    "hotw_v4_59",
-    "hotw_v4_60",
-    "hotw_v4_61",
-    "hotw_v4_62",
-    "hotw_v4_63",
-    "hotw_v4_64",
-    "hotw_v4_65",
-    "hotw_v4_66",
-    "hotw_v4_67",
-    "hotw_v4_68",
-    "hotw_v4_69",
-    "hotw_v4_70",
-    "hotw_v4_71",
-    "hotw_v4_72",
-    "hotw_v4_73"
-  ],
-  "rig": "/hotw/humanoid/rig.json",
-  "migration": {
-    "neutralSurfaceMaxErrorMetres": 1.5950317532522303e-09,
-    "sourceTopologyPreserved": true,
-    "elbowContactFit": true,
-    "forearmRollSamples": 3,
-    "calfEndpoints": true
-  },
+  "sourceWeights": 132677,
   "cullingBounds": {
     "min": [
       -0.646725869831034,
@@ -208,13 +103,7 @@
       1.287965440750122,
       0.5613575220108032
     ],
-    "maxSize": 1.5,
-    "paddingMetres": 0.15,
     "helper": "bounds",
-    "rendered": false,
-    "sampledPoses": 25,
-    "surfaces": [
-      "shared seated motion samples"
-    ]
+    "rendered": false
   }
 }

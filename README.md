@@ -5,7 +5,7 @@ This repository contains the downloadable characters for Hands on the Wheel (HOT
 ## Submit a character
 
 1. Fork this repository and create a branch in your fork.
-2. Export your character against HOTW's shared full-body skeleton. Use an updated character as a reference. The deformation rig is `hotw-humanoid-v4`: 74 runtime nodes, with IDs `hotw_v4_0` through `hotw_v4_73`. Preserve that bind pose and use `skeletonProfile: "hotw-humanoid-v4"` and `boneCount: 74` in `fullbody.json`. Include matching mesh metadata, foot contacts, and material layout. Include assets you have permission to share and credit their original creators.
+2. Export your character against HOTW's shared full-body skeleton. Use the [shared deformation rig](rig/hotw-humanoid-v4.json) as the reference for new submissions. Existing catalog characters may retain their authored weights on the HOTW motion rig. The deformation rig is `hotw-humanoid-v4`: 74 runtime nodes, with IDs `hotw_v4_0` through `hotw_v4_73`. Preserve that bind pose and use `skeletonProfile: "hotw-humanoid-v4"` and `boneCount: 74` in `fullbody.json`. Include matching mesh metadata, foot contacts, and material layout. Include assets you have permission to share and credit their original creators.
 3. Create a folder under `characters/` using a unique ID of up to 40 characters. Use lowercase letters, numbers, hyphens, or underscores, and start with a letter or number. The ID `default` is reserved.
 4. Add the files listed below. Set the ID, display name, and author in `character.json`.
 5. From the repository root, run `python tools/update_catalog.py`. Review the generated `catalog.json`, then commit it together with the character folder and open a pull request against `characters`.
