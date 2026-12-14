@@ -263,7 +263,7 @@ export class Hub{
   }
   async snapshot(){
     const installed=this.library?await this.library.installed():[]
-    return {profile:this.library?this.library.root.name:null,language:this.language,locale:this.locale(),connection:this.library?{port:Number(this.connection.base.split(':').at(-1)),session:this.connection.session.slice(0,8)+'…'+this.connection.session.slice(-8),downloadLocation:this.connection.downloadLocation,canOpenCharacterFolder:this.connection.capabilities.openCharacterFolder===true}:null,
+    return {profile:this.library?this.library.root.name:null,language:this.language,locale:this.locale(),connection:this.library?{port:Number(this.connection.base.split(':').at(-1)),session:this.connection.session.slice(0,8)+'…'+this.connection.session.slice(-8),downloadLocation:this.connection.downloadLocation,downloadLocationCacheRisk:this.connection.downloadLocationCacheRisk,canOpenCharacterFolder:this.connection.capabilities.openCharacterFolder===true}:null,
       installed,catalog:[...(this.library?.catalog.values()||[])].map(entry=>{const item=installed.find(i=>i.id===entry.id);return{...entry,installed:Boolean(item),local:Boolean(item?.local),updateAvailable:Boolean(item?.updateAvailable)}})}
   }
   async initialize(){

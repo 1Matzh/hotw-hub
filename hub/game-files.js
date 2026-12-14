@@ -22,7 +22,7 @@ export class GameConnection{
     return response
   }
   async json(...args){const response=await this.request(...args);try{return await response.json()}catch{throw new GameConnectionError()}}
-  async connect(){const info=await this.json('session');if(info.protocol!==1||!info.success)throw Error('Please update Hands on the Wheel.');this.capabilities=info.capabilities||{};this.downloadLocation=typeof info.downloadLocation==='string'?info.downloadLocation:'';return new GameDirectory(this,'','BeamNG.drive',true)}
+  async connect(){const info=await this.json('session');if(info.protocol!==1||!info.success)throw Error('Please update Hands on the Wheel.');this.capabilities=info.capabilities||{};this.downloadLocation=typeof info.downloadLocation==='string'?info.downloadLocation:'';this.downloadLocationCacheRisk=info.downloadLocationCacheRisk===true;return new GameDirectory(this,'','BeamNG.drive',true)}
   async inventory(){const value=(await this.json('inventory')).characters;return Array.isArray(value)?value:[]}
   forget(path){for(const key of this.directories)if(key===path||key.startsWith(path+'/'))this.directories.delete(key);for(const key of this.kinds.keys())if(key===path||key.startsWith(path+'/'))this.kinds.delete(key)}
 }

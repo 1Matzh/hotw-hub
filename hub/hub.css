@@ -62,6 +62,7 @@ button:focus-visible, .rail-button:focus-visible { outline: 2px solid var(--text
 .setup-actions { display: flex; justify-content: flex-end; }
 .toolbar { padding-bottom: 19px; margin-bottom: 17px; border-bottom: 1px solid #39434f; }
 .transfer-location { display: block; margin: -5px 0 9px; overflow-wrap: anywhere; font-size: 11px; }
+.transfer-cache-warning { margin: 0 0 9px; color: #aa5100; font-size: 12px; }
 h1 { margin: 0; font-size: clamp(23px, 3.4vw, 34px); font-weight: 760; letter-spacing: -.045em; line-height: 1.12; }
 .catalog-filters { display: flex; align-items: center; gap: 9px; margin-bottom: 22px; }
 .filter-button { display: inline-flex; align-items: center; gap: 7px; min-height: 31px; padding: 4px 12px; border: 1px solid #4b5664; border-radius: 999px; background: transparent; font-size: 12px; }
@@ -162,6 +163,8 @@ dialog::backdrop { background: #10141bc9; }
 .settings-page { padding-top: 6px; }
 .settings-row { display: flex; align-items: center; justify-content: space-between; gap: 26px; padding: 25px 0; border-bottom: 1px solid #43505e; }
 .settings-row h2 { margin: 0 0 7px; font-size: 15px; font-weight: 650; }
+.settings-row .settings-version-label { margin: 0; }
+.settings-version { font-size: 13px; font-variant-numeric: tabular-nums; }
 .settings-row p { margin: 0; font-size: 13px; line-height: 1.5; }
 .settings-row > div { min-width: 0; }
 .settings-row select { max-width: 48%; min-height: 38px; padding: 8px 32px 8px 12px; border: 1px solid #526174; border-radius: 7px; background: #283341; color: var(--text); font: inherit; font-size: 13px; }

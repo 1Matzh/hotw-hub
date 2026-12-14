@@ -40,6 +40,7 @@ while (walker.nextNode()) {
 }
 const staticAttributes = [...document.querySelectorAll('[aria-label],[title]')].flatMap(node =>
   ['aria-label','title'].filter(name=>node.hasAttribute(name)).map(name=>({node,name,source:node.getAttribute(name)})))
+$('installed-addon-version').textContent = 'v' + addonVersion
 function t(source, parameters) {
   if (typeof source !== 'string') return source
   const translated = languageCatalog.messages[activeLocale]?.[source] || source
@@ -381,6 +382,9 @@ function trackOperation(name, action) {
   const location = $('transfer-location')
   location.textContent = action === 'remove' ? '' : state.connection?.downloadLocation || ''
   location.hidden = !location.textContent
+  const warning = $('transfer-cache-warning')
+  warning.hidden = location.hidden || !state.connection?.downloadLocationCacheRisk
+  warning.textContent = warning.hidden ? '' : t('BeamNG may remove characters from this folder when you clear its cache.')
   transfer.hidden = false
   bar.removeAttribute('value')
   drawIcon(transfer.querySelector('svg'), action === 'remove' ? 'trash3-fill' : 'download')

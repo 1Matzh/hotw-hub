@@ -113,6 +113,10 @@ THE SOFTWARE.
             <div><h2>Game connection</h2><dl class="connection-details muted"><div><dt>Session</dt><dd><code id="connection-session"></code></dd></div><div><dt>Port</dt><dd id="connection-port"></dd></div></dl></div>
             <button id="choose" class="secondary" hidden>Connect to BeamNG.drive</button>
           </div>
+          <div class="settings-row">
+            <h2 class="settings-version-label">HOTW Hub version</h2>
+            <span id="installed-addon-version" class="settings-version"></span>
+          </div>
         </section>
         <div class="catalog-filters" id="catalog-filters" role="group" aria-label="Sort characters">
           <button class="filter-button" id="sort-new" aria-pressed="true"><svg class="icon" aria-hidden="true" data-icon="sun"></svg> New</button>
@@ -143,6 +147,7 @@ THE SOFTWARE.
       <span id="transfer-message" role="status"></span>
     </div>
     <code id="transfer-location" class="transfer-location muted" hidden></code>
+    <p id="transfer-cache-warning" class="transfer-cache-warning" hidden></p>
     <progress id="download-progress" max="1" aria-label="Character download progress"></progress>
     <div class="transfer-meta muted"><span id="transfer-count"></span><span id="transfer-percent"></span></div>
   </section>

@@ -12,7 +12,9 @@ The Hub follows the game's language by default when connected. The standalone Hu
 
 ## Local character
 
-Put your game-ready character in `<BeamNG user folder>/hotw/characters/<id>/`. Use a unique ID of up to 40 lowercase letters, digits, hyphens, and underscores, starting with a letter or digit. The folder must contain `character.json`, `fullbody.xml`, `fullbody.json`, `feet.json`, `materials.json`, `colors.json`, `thumbnail.png`, and its textures. The rig and material paths must follow the [character submission guide](https://github.com/1Matzh/hotw-hub/blob/characters/README.md).
+Put your game-ready character in an ID subfolder of the download destination. The default is `<BeamNG user folder>/hotw/characters/`. Change it under **Character → Download more characters → Change folder**. HOTW moves installed packages and checks the destination before removing the source files. A conflicting package must be resolved before the location can change. Save the folder and copy a fresh connection link to use it in the browser. The recommended `settings/hotw/characters/` destination lives with user settings.
+
+Use a unique ID of up to 40 lowercase letters, digits, hyphens, and underscores, starting with a letter or digit. The folder must contain `character.json`, `fullbody.xml`, `fullbody.json`, `feet.json`, `materials.json`, `colors.json`, `thumbnail.png`, and its textures. The rig and canonical material paths must follow the [character submission guide](https://github.com/1Matzh/hotw-hub/blob/characters/README.md).
 
 For example, `hotw/characters/my-driver/character.json` contains:
 
