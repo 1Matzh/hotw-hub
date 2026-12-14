@@ -29,6 +29,8 @@ Open **Characters** in HOTW to reload the game list, and open **Installed** in t
 - **Application:** open pull requests against `main`.
 - **Characters:** follow the [submission guide](https://github.com/1Matzh/hotw-hub/blob/characters/README.md) and open pull requests against `characters`.
 
+See [Contributors](CONTRIBUTORS.md) for the people behind the HOTW Hub and its character catalog.
+
 ## Character removal requests
 
 If you own a character included in the catalog and would like it removed, please contact [1Matzh on the BeamNG.drive forum](https://www.beamng.com/members/1matzh.835029/).
