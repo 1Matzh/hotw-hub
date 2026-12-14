@@ -1315,8 +1315,8 @@
         },
         {
           "path": "materials.json",
-          "size": 2884,
-          "sha256": "b52a5ca1de070c8debe1fd1a57dea8f53c06db32b3df9af3f5d0fde46fb9bf06"
+          "size": 2302,
+          "sha256": "fde5e352ff2dc05c612e5edf7078b33303a375eac8dbb64e531f60c187e16e3d"
         },
         {
           "path": "textures/loona_body.png",
@@ -1345,7 +1345,7 @@
         }
       ],
       "createdAt": "2026-12-14T15:07:14Z",
-      "updatedAt": "2026-12-14T15:07:14Z"
+      "updatedAt": "2026-12-14T17:24:51Z"
     }
   ]
 }
