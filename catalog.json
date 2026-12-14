@@ -1279,6 +1279,73 @@
       ],
       "createdAt": "2026-11-25T19:54:56Z",
       "updatedAt": "2026-12-05T06:26:36Z"
+    },
+    {
+      "id": "loona",
+      "name": "Loona",
+      "authors": [
+        "Teiozemo",
+        "Jhonny As Disco"
+      ],
+      "files": [
+        {
+          "path": "character.json",
+          "size": 105,
+          "sha256": "00d39839410cad435ff9735a2173149312ea441ef1a212a8bf5c0f02efd686dd"
+        },
+        {
+          "path": "colors.json",
+          "size": 4,
+          "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+        },
+        {
+          "path": "feet.json",
+          "size": 1340,
+          "sha256": "ab9e0e73875e960f642d2ad25f98b302a5b77120864668aa0b0637a8df9e15c7"
+        },
+        {
+          "path": "fullbody.json",
+          "size": 555,
+          "sha256": "bd406eefd2101c9594d6d86391b858f42941ed908d4b3342fbe8b2cb7c6af7ee"
+        },
+        {
+          "path": "fullbody.xml",
+          "size": 27624983,
+          "sha256": "feac0e18f4c1c49748887528ccc681c28df0192fd38c496f18e4f898f17ed78a"
+        },
+        {
+          "path": "materials.json",
+          "size": 2302,
+          "sha256": "fde5e352ff2dc05c612e5edf7078b33303a375eac8dbb64e531f60c187e16e3d"
+        },
+        {
+          "path": "textures/loona_body.png",
+          "size": 1221276,
+          "sha256": "c9120f8e65edab1fecbf608a960f8a57ed7f7e2f50bfb670d3e45ac3a50e4268"
+        },
+        {
+          "path": "textures/loona_eyes.png",
+          "size": 253834,
+          "sha256": "a38873340412584a1d6fd4d310b7b5ad237a1ced9c297e829e0152fabfdd2a60"
+        },
+        {
+          "path": "textures/loona_hair_fur.png",
+          "size": 1105338,
+          "sha256": "64d2369852bd6fcb91c9d857dc3cc12ad7c666b990a44b5544baa31df02f7e75"
+        },
+        {
+          "path": "textures/loona_outfit.png",
+          "size": 445596,
+          "sha256": "d86741c04239bdcffa8d6c431e59bf65604984fd1b751b2705b4cc63ac3b1948"
+        },
+        {
+          "path": "thumbnail.png",
+          "size": 144584,
+          "sha256": "e8a0785f023581609ef688ea350056ee19db438d76450e53f6f7087c8aeccd99"
+        }
+      ],
+      "createdAt": "2026-12-14T15:07:14Z",
+      "updatedAt": "2026-12-14T17:24:51Z"
     }
   ]
 }

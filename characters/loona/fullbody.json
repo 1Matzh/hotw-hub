@@ -1,0 +1,27 @@
+{
+  "source": "LoonaGaming.dae",
+  "meshes": [
+    {
+      "name": "loona_body",
+      "part": "upperbody",
+      "vertices": 15551,
+      "triangles": 30862
+    },
+    {
+      "name": "loona_outfit",
+      "part": "upperbody",
+      "vertices": 10570,
+      "triangles": 20612
+    },
+    {
+      "name": "rig_hotw_head_loona",
+      "part": "head",
+      "vertices": 19604,
+      "triangles": 38748
+    }
+  ],
+  "nativeReady": true,
+  "originalSkin": true,
+  "skeletonProfile": "hotw-motion-original-skin",
+  "boneCount": 57
+}

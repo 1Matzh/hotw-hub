@@ -1,0 +1,98 @@
+{
+  "hotw_character_loona_eyes": {
+    "name": "hotw_character_loona_eyes",
+    "mapTo": "hotw_character_loona_eyes",
+    "class": "Material",
+    "version": 1.5,
+    "doubleSided": true,
+    "alphaTest": false,
+    "alphaRef": 90,
+    "Stages": [
+      {
+        "baseColorMap": "/hotw/characters/loona/textures/loona_eyes.png",
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.9921568627450981,
+        "opacityFactor": 1
+      }
+    ],
+    "materialTag0": "hotw"
+  },
+  "hotw_character_loona_body": {
+    "name": "hotw_character_loona_body",
+    "mapTo": "hotw_character_loona_body",
+    "class": "Material",
+    "version": 1.5,
+    "doubleSided": true,
+    "alphaTest": false,
+    "alphaRef": 90,
+    "Stages": [
+      {
+        "baseColorMap": "/hotw/characters/loona/textures/loona_body.png",
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.9921568627450981,
+        "opacityFactor": 1
+      }
+    ],
+    "materialTag0": "hotw"
+  },
+  "hotw_character_loona_hair_fur": {
+    "name": "hotw_character_loona_hair_fur",
+    "mapTo": "hotw_character_loona_hair_fur",
+    "class": "Material",
+    "version": 1.5,
+    "doubleSided": true,
+    "alphaTest": true,
+    "alphaRef": 90,
+    "Stages": [
+      {
+        "baseColorMap": "/hotw/characters/loona/textures/loona_hair_fur.png",
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.9921568627450981,
+        "opacityFactor": 1
+      }
+    ],
+    "materialTag0": "hotw"
+  },
+  "hotw_character_loona_outfit": {
+    "name": "hotw_character_loona_outfit",
+    "mapTo": "hotw_character_loona_outfit",
+    "class": "Material",
+    "version": 1.5,
+    "doubleSided": true,
+    "alphaTest": false,
+    "alphaRef": 90,
+    "Stages": [
+      {
+        "baseColorMap": "/hotw/characters/loona/textures/loona_outfit.png",
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.9921568627450981,
+        "opacityFactor": 1
+      }
+    ],
+    "materialTag0": "hotw"
+  }
+}
